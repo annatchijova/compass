@@ -178,7 +178,7 @@ La tesis. "Una brújula, no un espejo" y "ningún número sale del modelo" se
 agarran en el primer párrafo y no se sueltan.
 
 Y una observación sobre la forma: ~1500 líneas de documentación para ~4500 de
-código, con 162 tests. Ese no es un ratio de hackathon, es un ratio de
+código, con 162 tests. Ese no es un ratio de project-sprint, es un ratio de
 proyecto que quiere ser auditado. La sección de puntos ciegos declarados hace
 más por la credibilidad que cualquier claim del README — es raro y es lo mejor
 que tiene.

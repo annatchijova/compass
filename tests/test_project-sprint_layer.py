@@ -1,4 +1,4 @@
-"""Tests de la capa del hackathon: DemoBackend, GeminiBackend (fail-closed),
+"""Tests de la capa del project-sprint: DemoBackend, GeminiBackend (fail-closed),
 la invariante de arquitectura a nivel API, y un smoke del ciclo HTTP.
 
 No prueban Gemini EN VIVO (punto ciego declarado, como Anthropic/Ollama):

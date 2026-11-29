@@ -1,11 +1,11 @@
 <!--
-Paste-ready EXTRA text for the Devpost submission. Written to carry the
+Paste-ready EXTRA text for the project-page delivery. Written to carry the
 autonomous-agent story in prose, since the demo video is final. Copy the
-section below (from "The autonomous layer" down) straight into the Devpost
+section below (from "The autonomous layer" down) straight into the project-page
 "Text description" / "Features and functionality" field.
 -->
 
-# Devpost — EXTRA text (paste this)
+# project-page — EXTRA text (paste this)
 
 ## The autonomous layer: an agent that acts, not one that waits
 
@@ -30,7 +30,7 @@ compass and, for each one:
 
 The person wakes up to a ready-to-act briefing. The heavy lifting — gap
 analysis, web research, drafting, and fleet-wide ledger verification — already
-happened while they slept. This is the hackathon's thesis delivered literally:
+happened while they slept. This is the project-sprint's thesis delivered literally:
 **runs in the background, handles the heavy lifting, async.**
 
 ## The discipline that makes it trustworthy
@@ -80,4 +80,4 @@ custody. That test *is* the thesis, now proven for the autonomous actor too.
 > Cloud Scheduler: while you sleep it drafts your next experiment, finds where to
 > run it, and stands guard over a tamper-evident ledger — autonomous over the
 > heavy lifting, never over your decision, and provably unable to move a single
-> sealed number. #AllThingsAgenticHackathon
+> sealed number. #AllThingsAgenticproject-sprint

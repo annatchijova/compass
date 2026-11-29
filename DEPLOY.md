@@ -3,7 +3,7 @@
 Spin-up for the COMPASS backend on Google Cloud Run, with Gemini served by
 Vertex AI through the service identity (no API key stored in the service).
 
-Three mandatory hackathon boxes, all checked: **Gemini** (Vertex AI), a
+Three mandatory project-sprint boxes, all checked: **Gemini** (Vertex AI), a
 **Google agent framework** (ADK), and a **Google Cloud service** (Cloud Run).
 The index is sealed by the deterministic core, never by Gemini — swapping the
 model changes only the narration.

@@ -1,6 +1,6 @@
 # COMPASS — All Things Agentic submission
 
-Paste-ready text for Devpost. Fill the _bracketed_ items after deploy.
+Paste-ready text for project-page. Fill the _bracketed_ items after deploy.
 
 - **Category:** Collaborative Partner
 - **Repository:** https://github.com/annatchijova/compass
@@ -131,7 +131,7 @@ self-perception-vs-data confrontation with a careful threshold, off-machine
 anchoring of the tail hash, and tuning the provisional weights against real
 dogfooding data. The full list is under "Still open" in the README.
 
-## Hackathon checklist
+## project-sprint checklist
 
 | Requirement | Where |
 |---|---|

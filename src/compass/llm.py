@@ -689,7 +689,7 @@ class GeminiBackend:
     Usa el SDK oficial ``google-genai`` (importado PEREZOSAMENTE: el core
     de COMPASS sigue siendo stdlib pura; solo quien elige este backend
     paga la dependencia). Un único backend cubre los dos caminos que el
-    hackathon acepta para el modelo obligatorio:
+    project-sprint acepta para el modelo obligatorio:
 
     - Gemini API: se lee la key de ``GEMINI_API_KEY`` (o ``GOOGLE_API_KEY``)
       en el momento de uso; no se loguea ni se persiste (secret-lifecycle).
@@ -915,7 +915,7 @@ AVAILABLE_BACKENDS = ("fake", "demo", "gemini", "anthropic", "ollama", "openai")
 
 
 def backend_from_kind(kind: str) -> Backend:
-    """Construye un backend por su nombre. 'gemini' es el del hackathon; 'fake'
+    """Construye un backend por su nombre. 'gemini' es el del project-sprint; 'fake'
     y 'demo' corren offline sin credencial."""
     if kind == "fake":
         return FakeBackend(

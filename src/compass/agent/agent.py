@@ -1,6 +1,6 @@
 """Equipo multi-agente de COMPASS sobre Google ADK.
 
-Categoría del hackathon: **Collaborative Partner** — un EQUIPO de agentes que
+Categoría del project-sprint: **Collaborative Partner** — un EQUIPO de agentes que
 acompaña a la persona por el ciclo abductivo. Un **Companion** orquestador
 delega en especialistas (ADK `sub_agents`, delegación LLM entre agentes):
 

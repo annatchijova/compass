@@ -120,7 +120,7 @@ Every step below is sealed and appears in the append-only audit chain:
 
 ---
 
-## Hackathon — All Things Agentic
+## project-sprint — All Things Agentic
 
 **Category: Collaborative Partner** — an interactive agent that walks the
 person through the abductive cycle and learns from the sealed state between
@@ -185,7 +185,7 @@ never touches the decision path:
 - **Architecture test:** swapping the model backend (Gemini ↔ the offline
   `demo`/`fake` backend) changes only the wording — never a verdict, seal,
   or the chain of custody. This is enforced by
-  `tests/test_hackathon_layer.py::test_swapping_narrator_backend_never_changes_the_seal`.
+  `tests/test_project-sprint_layer.py::test_swapping_narrator_backend_never_changes_the_seal`.
 
 ### What Gemini actually does here
 
@@ -498,7 +498,7 @@ work that is simply not done yet.
 
 | # | Open item | Where it bites |
 |---|---|---|
-| 1 | **Demo video not recorded.** | README and `docs/SUBMISSION.md` both still say *to be filled*. |
+| 1 | **Demo video not recorded.** | README and `docs/DELIVERY.md` both still say *to be filled*. |
 | 2 | **The demo scenario cannot exercise `discriminate`.** Both seeded hypotheses are already resolved (one corroborated, one weakened), and only an *unresolved* capability required by exactly one path can discriminate. | The trajectory comparison always lands on its honest empty case, so the cheapest-next-experiment logic is never demonstrated. Seeding a third, still-latent capability would fix it — and would also change the dashboard's "single next step". |
 | 3 | **The CLI speaks Spanish only.** The API, narrator and frontend are bilingual EN/ES. | Mixed-language experience for anyone driving the core from a terminal. |
 | 4 | **Engine weights still provisional.** `decision_record` #1 names the reopening condition: an audit against real data. | Every index is "accumulation under v1 rules", not a tuned measurement. |

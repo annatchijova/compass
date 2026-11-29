@@ -3,7 +3,7 @@
 
 It exists for two reasons:
 
-1. The hackathon's hosted URL must not show an empty compass: on startup
+1. The project-sprint's hosted URL must not show an empty compass: on startup
    the API seeds this scenario if the database has no person.
 2. It is honest dogfooding (design doc §8): "user zero: you". The scenario
    walks the full abductive cycle — evidence of several types, two rival

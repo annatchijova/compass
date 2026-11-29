@@ -1,6 +1,6 @@
 """COMPASS Autopilot: el equipo trabajando en BACKGROUND, sin supervisión.
 
-Categoría del hackathon (thesis "runs async, does the heavy lifting"): el
+Categoría del project-sprint (thesis "runs async, does the heavy lifting"): el
 mismo equipo que en el chat ADK (Analyst, Activity Scout, Reflector) corre
 acá de forma DESATENDIDA — un job async (Cloud Run Job + Cloud Scheduler)
 que, mientras la persona duerme, hace el trabajo pesado del próximo paso:
@@ -354,7 +354,7 @@ def sweep(*, backend: Backend, data_dir: str | None = None,
           language: str = "English") -> list[dict]:
     """Barre TODAS las brújulas: por cada una, corre el autopilot una vez,
     guarda el briefing al lado y la snapshotea de vuelta a GCS. El acto
-    async, en background, "across many users" del thesis del hackathon."""
+    async, en background, "across many users" del thesis del project-sprint."""
     data_dir = data_dir or storage.DATA_DIR
     _restore_all_from_gcs(data_dir)
     uids = enumerate_uids(data_dir)
